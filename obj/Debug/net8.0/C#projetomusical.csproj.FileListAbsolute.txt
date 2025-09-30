@@ -1,0 +1,14 @@
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\bin\Debug\net8.0\C#projetomusical.exe
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\bin\Debug\net8.0\C#projetomusical.deps.json
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\bin\Debug\net8.0\C#projetomusical.runtimeconfig.json
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\bin\Debug\net8.0\C#projetomusical.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\bin\Debug\net8.0\C#projetomusical.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\refint\C#projetomusical.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\C#projetomusical.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\C#projetomusical\obj\Debug\net8.0\ref\C#projetomusical.dll
